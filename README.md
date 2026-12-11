@@ -1,5 +1,12 @@
 # ZMK-DONGLE-LCD
 
+本 fork 新增 [240×280 竖屏 WALL-E 主题](themes/walle-portrait/README.md)，
+默认启用，沿用作者的 eyelash_nano 板型和 LCD 接线。宽黑边朝下，
+顶部机器人眼睛、中间层名与 WPM、底部左右手电量卡，并为 R 角留白。
+关闭 `CONFIG_ZMK_DONGLE_LCD_WALLE_PORTRAIT` 可恢复原 operator 界面。
+Actions 仅手动触发；本次移植尚未构建。仓库构建矩阵仍是 Sofle 测试键位，
+用于 Velvet 时应从 Velvet 配置引用本模块并保留 Velvet 的 keymap。
+
 把「带 LCD 屏幕的 ZMK 接收器（dongle / central）」抽成一个独立、可被 `west.yml`
 引用的 ZMK 模块。
 

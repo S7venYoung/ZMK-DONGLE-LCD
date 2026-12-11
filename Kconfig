@@ -1,3 +1,8 @@
+config ZMK_DONGLE_LCD_WALLE_PORTRAIT
+    bool "Portrait WALL-E LCD theme"
+    depends on ZMK_DISPLAY
+    default n
+
 config ZMK_BATTERY_RGB
     bool "Battery / connection indicator on a WS2812 strip"
     select LED_STRIP
